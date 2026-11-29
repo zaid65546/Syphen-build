@@ -1,5 +1,4 @@
-<p align="center">
-  <img src="docs/assets/banner.svg" alt="Neptune VI" width="100%">
+
 </p>
 
 <p align="center">
@@ -175,18 +174,4 @@ Needs Visual Studio Build Tools (MSVC + Windows SDK) and [rustup](https://rustup
 
 - Ray-traced light is not running yet. An ambient pass stands in, so some rooms and water look off.
 - Frame rate dips while the world streams in.
-- Tested on one PC: Ryzen 7 9800X3D · RTX 5070 Ti 16 GB · 32 GB RAM.
-
-<br>
-
-## ◆ Credits
-
-**Traffic** &amp; **imgone** for Neptune, the base of this port.
-Built on Marvisak/VIctory · fxceless &amp; myokex (base, levels on demand, heap sync; PRs by Jonirulah, Flyander, AscilCH) · soldsawn (shader translator) · Belobug &amp; ShakiraRED-dt (ambient pass) · ZSlayerHQ · JoshuuDev · skornuta · Trexies · the DexNom FidelityFX patch · domints (Windows 10 Agility SDK loader, fxceless/victory-fork#402). Full list in [`docs/NEPTUNE-README.txt`](docs/NEPTUNE-README.txt).
-Port by **zm0kie**.
-
-<br>
-
-<p align="center">
-  <sub>GPL-3.0-or-later · not affiliated with Rockstar Games, Take-Two Interactive or Microsoft</sub>
-</p>
+-
